@@ -1,0 +1,10 @@
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\bin\Debug\MyFirst.exe.config
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\bin\Debug\MyFirst.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\bin\Debug\MyFirst.pdb
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.csproj.AssemblyReference.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.Form1.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.Properties.Resources.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.csproj.GenerateResource.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.csproj.CoreCompileInputs.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\MyFirst\obj\Debug\MyFirst.pdb

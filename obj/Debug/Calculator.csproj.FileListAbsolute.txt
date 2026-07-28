@@ -1,0 +1,10 @@
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\bin\Debug\MyFirst.exe.config
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\bin\Debug\MyFirst.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\bin\Debug\MyFirst.pdb
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\Calculator.csproj.AssemblyReference.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\MyFirst.Form1.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\MyFirst.Properties.Resources.resources
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\Calculator.csproj.GenerateResource.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\MyFirst.exe
+C:\Users\Abd-Ulhameed\Desktop\My First\Calcultor\obj\Debug\MyFirst.pdb
